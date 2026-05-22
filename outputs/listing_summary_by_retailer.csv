@@ -1,0 +1,15 @@
+retailer,product_type,cage_free,listing_count
+Carrefour,hen_shell_eggs,unknown,2
+Carrefour,hen_shell_eggs,yes,5
+Carrefour,quail_eggs_exclude_or_separate,unknown,1
+DIA,egg_ingredient_or_processed_egg,unknown,1
+DIA,hen_shell_eggs,unknown,3
+DIA,hen_shell_eggs,yes,7
+Eroski,hen_shell_eggs,unknown,27
+Eroski,hen_shell_eggs,yes,31
+Eroski,other_or_unknown,unknown,2
+Eroski,other_or_unknown,yes,8
+Eroski,quail_eggs_exclude_or_separate,unknown,3
+Eroski,quail_eggs_exclude_or_separate,yes,2
+Lidl,hen_shell_eggs,unknown,22
+Mercadona,hen_shell_eggs,unknown,1
